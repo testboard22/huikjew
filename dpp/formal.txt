@@ -1,0 +1,3 @@
+Customer Service <support@{domain}>
+Security Department <security@{domain}>
+Verification Team <verify@{domain}>

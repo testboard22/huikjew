@@ -1,0 +1,59 @@
+Important: {companyname} Notification
+Action Required: {email}
+Security Alert for {domain}
+Benefits SharePoint : {companyname} Documents Pending Review On Checklist_501
+Benefits SharePoint : {companyname} Documents Pending Review On Procedure_323
+Benefits SharePoint : {companyname} Drafts for Approval On Checklist_660
+Benefits SharePoint : {companyname} Drafts for Approval On Form_583
+Benefits SharePoint : {companyname} Drafts for Approval On Procedure_225
+Compensation SharePoint : {domain}Documents Pending Review On Guide_275
+Compensation SharePoint : {domain} Documents Pending Review On Guide_432
+Compensation SharePoint : {domain} Documents Pending Review On Guide_688
+Compensation SharePoint : {domain} Documents Pending Review On Procedure_317
+Compensation SharePoint : {domain} Documents Pending Review On Report_510
+Compensation SharePoint : {domain} Drafts for Approval On Policy_273
+Compliance SharePoint : {domain} Documents Pending Review On Checklist_918
+Compliance SharePoint : {domain} Documents Pending Review On Form_195
+Compliance SharePoint : {date} Documents Pending Review On Form_512
+Compliance SharePoint : {date }Documents Pending Review On Form_989
+Compliance SharePoint : {date} Drafts for Approval On Report_801
+Employee Handbook SharePoint :{companyname} Drafts for Approval On Checklist_308
+Employee Handbook SharePoint : {date}Drafts for Approval On Policy_649
+Employee Handbook SharePoint : {companyname}Drafts for Approval On Policy_947
+HR Policy SharePoint : {domain}Documents Pending Review On Guide_116
+HR Policy SharePoint : {domain}Documents Pending Review On Guide_364
+HR Policy SharePoint : {domain} Documents Pending Review On Guide_804
+HR Policy SharePoint : {domain} Documents Pending Review On Procedure_474
+HR Policy SharePoint : {domain}Documents Pending Review On Procedure_701
+HR Policy SharePoint : {date} Drafts for Approval On Report_420
+Offboarding SharePoint : Documents Pending Review On Guide_256
+Offboarding SharePoint : {companyname}Drafts for Approval On Policy_263
+Onboarding SharePoint : Documents Pending Review On Form_273 {date}
+Onboarding SharePoint : {companyname}Documents Pending Review On Form_393
+Benefits SharePoint : Finalized Documents On Form_414
+Benefits SharePoint :{companyname} Finalized Documents On Policy_869 
+Benefits SharePoint : {companyname}Finalized Documents On Procedure_138
+Benefits SharePoint : {companyname}New Policy Update On Form_398
+Benefits SharePoint : New Policy Update On Form_792-{masked_email}
+Compensation SharePoint : Information Available On Policy_355-{masked_email}
+Compensation SharePoint : {date} Information Available On Procedure_119
+Compensation SharePoint : New Policy Update On Checklist_787
+Compensation SharePoint : New Policy Update On Form_233
+Compensation SharePoint : New Policy Update On Procedure_899
+Compensation SharePoint : New Policy Update On Report_960
+Compliance SharePoint : {masked_email}Finalized Documents On Form_536
+Compliance SharePoint : Finalized Documents On Guide_390
+Compliance SharePoint : {masked_email}Finalized Documents On Policy_912
+Compliance SharePoint : Information Available On Form_826
+Compliance SharePoint : Information Available On Guide_304 {masked_email}
+Compliance SharePoint : Information Available On Procedure_831 {masked_email}
+Compliance SharePoint : New Policy Update On Checklist_919
+Compliance SharePoint : New Policy Update On Form_256
+Employee Handbook SharePoint : Finalized Documents On Procedure_323
+HR Policy SharePoint : Finalized Documents On Checklist_327
+HR Policy SharePoint : Finalized Documents On Guide_688
+HR Policy SharePoint : Information Available On Form_371
+HR Policy SharePoint : New Policy Update On Report_143
+Offboarding SharePoint : Finalized Documents On Guide_111
+Offboarding SharePoint : Information Available On Policy_358
+Offboarding SharePoint : New Policy Update On Guide_333
